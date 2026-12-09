@@ -69,7 +69,6 @@ exclude.workspace = true
 
 [package.metadata.details]
 title = "API client for zapper.xyz"
-profiles = ["api-client"]
 
 [lints]
 workspace = true
