@@ -1653,6 +1653,10 @@ quiet = true
 if_missing = "error"
 env = "exec"
 
+[profiles.prod]
+
+[profiles.test]
+
 [providers]
 keychain = { type = "keychain", service = "zapper-xyz-api" }
 age = { type = "age", recipients = ["age1sf4r4amev2svqr6llwg8hgtz9n7p5qdh7hh0mavcshzfrmgfduksnq3hql","age1605gsnxpe536sprwccyumq74veg0g80u55n8ggems0t8deau6qdsfnq3m3","age1w394fkfv50kh00wfdxn3ffzgywenapfv77cjdhl9usrpu2u694vqslg8sr"]}
